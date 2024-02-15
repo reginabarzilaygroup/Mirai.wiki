@@ -6,7 +6,7 @@ See the [Ark wiki](https://github.com/reginabarzilaygroup/ark/wiki) for more com
 Example scripts for bash, batch, and powershell:
 [ark_predict.zip](https://github.com/reginabarzilaygroup/ark/files/14299465/ark_predict.zip). Each of these scripts accepts a directory, host, and port as input. The script then submits every DICOM image in the input directory to the host, assuming that the ark server is running.
 
-[Mirai example data](https://www.dropbox.com/scl/fi/xfrti6z41ihzs9i7587ju/mirai_demo_data.zip?rlkey=iq3957hio9b3tmogwb5uljdrc&dl=0)
+[Mirai example data](https://www.dropbox.com/scl/fi/xfrti6z41ihzs9i7587ju/mirai_demo_data.zip?rlkey=iq3957hio9b3tmogwb5uljdrc&dl=1)
 
 # Prediction using published container
 
