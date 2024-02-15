@@ -30,7 +30,7 @@ mkdir mirai_demo_data && tar -xf mirai_demo_data.zip -C mirai_demo_data
 # Mac/Linux
 ./ark_predict.sh mirai_demo_data
 
-# Windows use the following line
+# For windows, use this command instead
 #.\ark_predict.ps1 mirai_demo_data
 ```
 
