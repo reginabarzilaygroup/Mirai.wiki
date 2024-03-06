@@ -86,6 +86,7 @@ After submitting the four images of a mammogram exam, in 10-60 seconds, you shou
 }
 ```
 
+The numbers under "Year 1", "Year 2", Year X etc. represent the estimated probability that the patient will get breast cancer within X years. That is, the probabilities are cumulative.
 
 
 # Cite
