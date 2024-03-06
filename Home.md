@@ -14,6 +14,10 @@ A pre-built container is available on Docker Hub at https://hub.docker.com/r/mit
 
 The following commands are an example of how to download and run the container, as well as submit images for prediction.
 
+## Mac or Linux
+
+From a terminal:
+
 ```bash
 # Run published container
 docker run --rm -d -p 5000:5000 mitjclinic/mirai:latest
@@ -32,10 +36,56 @@ mkdir mirai_demo_data && tar -xf mirai_demo_data.zip -C mirai_demo_data
 # Submit images for prediction
 # Mac/Linux
 ./ark_predict.sh mirai_demo_data
-
-# For windows, use this command instead
-#.\ark_predict.ps1 mirai_demo_data
 ```
+
+## Windows
+
+Open PowerShell in administrative mode, and enter:
+```shell
+Set-ExecutionPolicy RemoteSigned
+```
+When prompted, confirm with "Y". The rest of the commands do not need a window with administrative access.
+
+```shell
+# Run published container in the background
+docker run --rm -d -p 5000:5000 mitjclinic/mirai:latest
+
+# Check that container is running, and get version
+curl.exe http://localhost:5000/info
+
+# Download and unzip zip file with scripts
+curl.exe -L -o ark_predict.zip "https://github.com/reginabarzilaygroup/ark/files/14299465/ark_predict.zip"
+tar -xf ark_predict.zip
+
+# Download example data
+curl.exe -L -o mirai_demo_data.zip "https://github.com/reginabarzilaygroup/Mirai/releases/latest/download/mirai_demo_data.zip"
+mkdir mirai_demo_data
+tar -xf mirai_demo_data.zip -C mirai_demo_data
+
+# Submit images for prediction
+.\ark_predict.ps1 mirai_demo_data
+```
+## Expected response
+
+After submitting the four images of a mammogram exam, in 10-60 seconds, you should see a response like:
+```json
+{
+  "data": {
+    "predictions": {
+      "Year 1": 0.0298,
+      "Year 2": 0.0483,
+      "Year 3": 0.0684,
+      "Year 4": 0.09,
+      "Year 5": 0.1016
+    }
+  },
+  "message": null,
+  "metadata": null,
+  "runtime": "21.27s",
+  "statusCode": 200
+}
+```
+
 
 
 # Cite
