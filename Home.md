@@ -4,7 +4,9 @@ For general usage, we recommend using the public Docker container which has been
 See the [Ark wiki](https://github.com/reginabarzilaygroup/ark/wiki) for more complete documentation.
 
 Example scripts for bash, batch, and powershell:
-[ark_predict.zip](https://github.com/reginabarzilaygroup/ark/files/14299465/ark_predict.zip). Each of these scripts accepts a directory, host, and port as input. The script then submits every DICOM image in the input directory to the host, assuming that the ark server is running.
+[ark_predict.zip](https://github.com/reginabarzilaygroup/Mirai/files/15322134/ark_predict.zip).  
+
+Each of these scripts accepts a directory, host, and port as input. The script then submits every DICOM image in the input directory to the host, assuming that the ark server is running.
 
 [Mirai example data](https://github.com/reginabarzilaygroup/Mirai/releases/latest/download/mirai_demo_data.zip)
 
