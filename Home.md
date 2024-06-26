@@ -8,7 +8,7 @@ Example scripts for bash, batch, and powershell:
 
 Each of these scripts accepts a directory, host, and port as input. The script then submits every DICOM image in the input directory to the host, assuming that the ark server is running.
 
-[Mirai example data](https://github.com/reginabarzilaygroup/Mirai/releases/download/v0.11.0/mirai_demo_data.zip)
+[Mirai example data](https://github.com/reginabarzilaygroup/Mirai/releases/download/v0.12.0/mirai_demo_data.zip)
 
 # Prediction using published container
 
