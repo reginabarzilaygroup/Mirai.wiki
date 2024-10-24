@@ -32,7 +32,7 @@ curl -L -o ark_predict.zip "https://github.com/reginabarzilaygroup/ark/files/142
 tar -xf ark_predict.zip
 
 # Download example data
-curl -L -o mirai_demo_data.zip "https://github.com/reginabarzilaygroup/Mirai/releases/latest/download/mirai_demo_data.zip"
+curl -L -o mirai_demo_data.zip "https://github.com/reginabarzilaygroup/Mirai/releases/download/v0.12.0/mirai_demo_data.zip"
 mkdir mirai_demo_data && tar -xf mirai_demo_data.zip -C mirai_demo_data
 
 # Submit images for prediction
@@ -60,7 +60,7 @@ curl.exe -L -o ark_predict.zip "https://github.com/reginabarzilaygroup/ark/files
 tar -xf ark_predict.zip
 
 # Download example data
-curl.exe -L -o mirai_demo_data.zip "https://github.com/reginabarzilaygroup/Mirai/releases/latest/download/mirai_demo_data.zip"
+curl.exe -L -o mirai_demo_data.zip "https://github.com/reginabarzilaygroup/Mirai/releases/download/v0.12.0/mirai_demo_data.zip"
 mkdir mirai_demo_data
 tar -xf mirai_demo_data.zip -C mirai_demo_data
 
