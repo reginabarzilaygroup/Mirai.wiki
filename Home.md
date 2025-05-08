@@ -12,7 +12,7 @@ Each of these scripts accepts a directory, host, and port as input. The script t
 
 # Prediction using published container
 
-A pre-built container is available on Docker Hub at https://hub.docker.com/r/mitjclinic/mirai.
+A pre-built [Docker](https://www.docker.com/) container is available on Docker Hub at https://hub.docker.com/r/mitjclinic/mirai.
 
 The following commands are an example of how to download and run the container, as well as submit images for prediction.
 
